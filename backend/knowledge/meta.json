@@ -1,0 +1,252 @@
+[
+  {
+    "id": "card_001",
+    "type": "overview",
+    "title": "Overview of the job market"
+  },
+  {
+    "id": "card_002",
+    "type": "role",
+    "title": "Role: Data Scientist"
+  },
+  {
+    "id": "card_003",
+    "type": "role",
+    "title": "Role: Data Analyst"
+  },
+  {
+    "id": "card_004",
+    "type": "role",
+    "title": "Role: Business Analyst"
+  },
+  {
+    "id": "card_005",
+    "type": "role",
+    "title": "Role: Machine Learning Engineer"
+  },
+  {
+    "id": "card_006",
+    "type": "role",
+    "title": "Role: Data Engineer"
+  },
+  {
+    "id": "card_007",
+    "type": "role",
+    "title": "Role: Python Developer"
+  },
+  {
+    "id": "card_008",
+    "type": "role_level",
+    "title": "Role: Data Scientist - Senior (6-8 Yrs)"
+  },
+  {
+    "id": "card_009",
+    "type": "role_level",
+    "title": "Role: Data Scientist - Mid (3-5 Yrs)"
+  },
+  {
+    "id": "card_010",
+    "type": "role_level",
+    "title": "Role: Data Scientist - Fresher"
+  },
+  {
+    "id": "card_011",
+    "type": "role_level",
+    "title": "Role: Data Scientist - Junior (0-2 Yrs)"
+  },
+  {
+    "id": "card_012",
+    "type": "role_level",
+    "title": "Role: Data Scientist - Lead/Architect (9+ Yrs)"
+  },
+  {
+    "id": "card_013",
+    "type": "role_level",
+    "title": "Role: Data Analyst - Junior (0-2 Yrs)"
+  },
+  {
+    "id": "card_014",
+    "type": "role_level",
+    "title": "Role: Data Analyst - Mid (3-5 Yrs)"
+  },
+  {
+    "id": "card_015",
+    "type": "role_level",
+    "title": "Role: Data Analyst - Senior (6-8 Yrs)"
+  },
+  {
+    "id": "card_016",
+    "type": "role_level",
+    "title": "Role: Data Analyst - Fresher"
+  },
+  {
+    "id": "card_017",
+    "type": "role_level",
+    "title": "Role: Data Analyst - Lead/Architect (9+ Yrs)"
+  },
+  {
+    "id": "card_018",
+    "type": "role_level",
+    "title": "Role: Machine Learning Engineer - Mid (3-5 Yrs)"
+  },
+  {
+    "id": "card_019",
+    "type": "role_level",
+    "title": "Role: Machine Learning Engineer - Senior (6-8 Yrs)"
+  },
+  {
+    "id": "card_020",
+    "type": "role_level",
+    "title": "Role: Machine Learning Engineer - Lead/Architect (9+ Yrs)"
+  },
+  {
+    "id": "card_021",
+    "type": "role_level",
+    "title": "Role: Machine Learning Engineer - Fresher"
+  },
+  {
+    "id": "card_022",
+    "type": "role_level",
+    "title": "Role: Machine Learning Engineer - Junior (0-2 Yrs)"
+  },
+  {
+    "id": "card_023",
+    "type": "role_level",
+    "title": "Role: Data Engineer - Mid (3-5 Yrs)"
+  },
+  {
+    "id": "card_024",
+    "type": "role_level",
+    "title": "Role: Data Engineer - Senior (6-8 Yrs)"
+  },
+  {
+    "id": "card_025",
+    "type": "role_level",
+    "title": "Role: Data Engineer - Lead/Architect (9+ Yrs)"
+  },
+  {
+    "id": "card_026",
+    "type": "role_level",
+    "title": "Role: Data Engineer - Junior (0-2 Yrs)"
+  },
+  {
+    "id": "card_027",
+    "type": "role_level",
+    "title": "Role: Data Engineer - Fresher"
+  },
+  {
+    "id": "card_028",
+    "type": "role_level",
+    "title": "Role: Business Analyst - Junior (0-2 Yrs)"
+  },
+  {
+    "id": "card_029",
+    "type": "role_level",
+    "title": "Role: Business Analyst - Senior (6-8 Yrs)"
+  },
+  {
+    "id": "card_030",
+    "type": "role_level",
+    "title": "Role: Business Analyst - Mid (3-5 Yrs)"
+  },
+  {
+    "id": "card_031",
+    "type": "role_level",
+    "title": "Role: Business Analyst - Lead/Architect (9+ Yrs)"
+  },
+  {
+    "id": "card_032",
+    "type": "role_level",
+    "title": "Role: Business Analyst - Fresher"
+  },
+  {
+    "id": "card_033",
+    "type": "role_level",
+    "title": "Role: Python Developer - Mid (3-5 Yrs)"
+  },
+  {
+    "id": "card_034",
+    "type": "role_level",
+    "title": "Role: Python Developer - Senior (6-8 Yrs)"
+  },
+  {
+    "id": "card_035",
+    "type": "role_level",
+    "title": "Role: Python Developer - Fresher"
+  },
+  {
+    "id": "card_036",
+    "type": "role_level",
+    "title": "Role: Python Developer - Lead/Architect (9+ Yrs)"
+  },
+  {
+    "id": "card_037",
+    "type": "role_level",
+    "title": "Role: Python Developer - Junior (0-2 Yrs)"
+  },
+  {
+    "id": "card_038",
+    "type": "city",
+    "title": "City: Mumbai"
+  },
+  {
+    "id": "card_039",
+    "type": "city",
+    "title": "City: Bangalore"
+  },
+  {
+    "id": "card_040",
+    "type": "city",
+    "title": "City: Chennai"
+  },
+  {
+    "id": "card_041",
+    "type": "city",
+    "title": "City: Pune"
+  },
+  {
+    "id": "card_042",
+    "type": "city",
+    "title": "City: Noida"
+  },
+  {
+    "id": "card_043",
+    "type": "city",
+    "title": "City: Gurgaon"
+  },
+  {
+    "id": "card_044",
+    "type": "city",
+    "title": "City: Remote"
+  },
+  {
+    "id": "card_045",
+    "type": "city",
+    "title": "City: Kolkata"
+  },
+  {
+    "id": "card_046",
+    "type": "city",
+    "title": "City: Ahmedabad"
+  },
+  {
+    "id": "card_047",
+    "type": "city",
+    "title": "City: Delhi"
+  },
+  {
+    "id": "card_048",
+    "type": "city",
+    "title": "City: Hyderabad"
+  },
+  {
+    "id": "card_049",
+    "type": "city",
+    "title": "City: Hubli"
+  },
+  {
+    "id": "card_050",
+    "type": "city",
+    "title": "City: Mumbai Suburban"
+  }
+]

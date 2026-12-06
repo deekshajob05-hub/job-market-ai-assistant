@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="manifest" href="/manifest.json">
+    <title>Job Market AI</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <div class="app-shell">
+
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-icon">AI</div>
+                <div>
+                    <h1>Job Market AI</h1>
+                    <span>Indian Tech Job Intelligence</span>
+                </div>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                <span>AI Assistant</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+
+            <section class="hero">
+                <div class="hero-badge">✦ Career Intelligence</div>
+
+                <h2>Explore the Indian<br><span>tech job market.</span></h2>
+
+                <p>
+                    Ask questions about jobs, salaries, skills, cities,
+                    experience levels and career opportunities.
+                </p>
+
+                <section class="search-box">
+                    <form id="chat-form">
+                        <div class="search-input-wrap">
+                            <span class="search-icon">⌕</span>
+
+                            <input
+                                id="question"
+                                type="text"
+                                placeholder="Ask anything about the tech job market..."
+                                autocomplete="off"
+                                required
+                            >
+
+                            <button type="submit" aria-label="Ask question">
+                                <span>Ask</span>
+                                <span class="arrow">→</span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <div class="suggestion-label">Try asking</div>
+
+                    <div class="chips">
+                        <button type="button" class="chip">
+                            <span>📊</span>
+                            How many jobs are in the dataset?
+                        </button>
+
+                        <button type="button" class="chip">
+                            <span>📍</span>
+                            Which cities have the most jobs?
+                        </button>
+
+                        <button type="button" class="chip">
+                            <span>💡</span>
+                            What skills should I learn for Data Scientist?
+                        </button>
+
+                        <button type="button" class="chip">
+                            <span>🎓</span>
+                            Which jobs are fresher friendly?
+                        </button>
+                    </div>
+                </section>
+            </section>
+
+            <div id="loading" class="loading hidden">
+                <div class="loading-spinner"></div>
+                <span>Analyzing the job market...</span>
+            </div>
+
+            <div id="error" class="error hidden"></div>
+
+            <section id="result" class="result hidden">
+
+    <div class="result-header">
+        <div>
+            <span id="result-label" class="result-label">AI INSIGHT</span>
+            <h3 id="result-title">Market Analysis</h3>
+        </div>
+        <span id="mode" class="mode-badge"></span>
+    </div>
+
+                <div id="answer" class="answer"></div>
+
+                <div id="sources"></div>
+
+                <div class="data-section">
+                    <div id="chart"></div>
+                    <div id="table"></div>
+                </div>
+
+                <details id="sql-details" class="sql-details hidden">
+                    <summary>
+                        <span>View SQL query</span>
+                        <span class="summary-arrow">⌄</span>
+                    </summary>
+                    <pre id="sql"></pre>
+                </details>
+
+            </section>
+
+            <section class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">⌕</div>
+                    <div>
+                        <h3>Smart Search</h3>
+                        <p>Ask questions in natural language.</p>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">▥</div>
+                    <div>
+                        <h3>Real Job Data</h3>
+                        <p>Explore thousands of Indian tech jobs.</p>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">✦</div>
+                    <div>
+                        <h3>AI Insights</h3>
+                        <p>Get useful career-focused answers.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <span>Job Market AI Assistant</span>
+            <span>•</span>
+            <span>Powered by Google Gemini</span>
+            <span>•</span>
+            <span>Do not enter personal information.</span>
+        </footer>
+
+    </div>
+
+    <script src="/app.js?v=2"></script>
+</body>
+</html>

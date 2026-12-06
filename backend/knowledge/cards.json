@@ -1,0 +1,352 @@
+[
+  {
+    "id":"card_001",
+    "type":"overview",
+    "title":"Overview of the job market",
+    "text":"Overview of the job market. Jobs in the dataset: 23201. Experience levels: Mid (3-5 Yrs) (44%), Junior (0-2 Yrs) (21%), Senior (6-8 Yrs) (21%), Fresher (10%), Lead\/Architect (9+ Yrs) (5%). Most requested skills (share of the 22654 jobs that list skills): python (19%), data analysis (17%), machine learning (16%), sql (13%), analytical (11%), business analysis (11%), artificial intelligence (9%), automation (9%), computer science (7%), data (7%). Salary in LPA (from 2768 jobs with a disclosed salary): median 14.0, middle half between 7.5 and 21.5. Top cities: Mumbai (14%), Bangalore (12%), Chennai (11%), Pune (11%), Noida (11%). Work mode: On-site (81%), Hybrid (10%), Remote (9%). Share of jobs marked fresher friendly: 18%. Main skill domains: Business Intelligence (48%), AI\/ML\/DL (28%), Cloud & DevOps (10%), Data Engineering (7%), Data Science (7%).",
+    "job_count":23201
+  },
+  {
+    "id":"card_002",
+    "type":"role",
+    "title":"Role: Data Scientist",
+    "text":"Role: Data Scientist. Jobs in the dataset: 6455. Experience levels: Mid (3-5 Yrs) (48%), Senior (6-8 Yrs) (24%), Junior (0-2 Yrs) (16%), Fresher (8%), Lead\/Architect (9+ Yrs) (5%). Most requested skills (share of the 6344 jobs that list skills): python (28%), machine learning (24%), sql (21%), data (15%), data analysis (15%), data engineering (12%), analytical (12%), analytics (11%), data science (10%), computer science (10%). Salary in LPA (from 757 jobs with a disclosed salary): median 17.5, middle half between 12.0 and 23.8. Top cities: Chennai (13%), Mumbai (12%), Pune (12%), Noida (12%), Gurgaon (11%). Work mode: On-site (77%), Hybrid (13%), Remote (11%). Share of jobs marked fresher friendly: 14%. Main skill domains: AI\/ML\/DL (30%), Business Intelligence (28%), Cloud & DevOps (22%), Data Engineering (10%), Data Science (9%).",
+    "job_count":6455
+  },
+  {
+    "id":"card_003",
+    "type":"role",
+    "title":"Role: Data Analyst",
+    "text":"Role: Data Analyst. Jobs in the dataset: 4729. Experience levels: Mid (3-5 Yrs) (40%), Junior (0-2 Yrs) (30%), Fresher (13%), Senior (6-8 Yrs) (13%), Lead\/Architect (9+ Yrs) (3%). Most requested skills (share of the 4598 jobs that list skills): data analysis (55%), analytical (15%), power bi (10%), sql (10%), business analysis (10%), project management (9%), python (9%), data management (8%), data analytics (7%), analytics (7%). Salary in LPA (from 640 jobs with a disclosed salary): median 9.5, middle half between 4.5 and 14.0. Top cities: Noida (13%), Bangalore (11%), Ahmedabad (11%), Kolkata (11%), Pune (11%). Work mode: On-site (86%), Remote (8%), Hybrid (6%). Share of jobs marked fresher friendly: 27%. Main skill domains: Business Intelligence (93%), AI\/ML\/DL (7%).",
+    "job_count":4729
+  },
+  {
+    "id":"card_004",
+    "type":"role",
+    "title":"Role: Business Analyst",
+    "text":"Role: Business Analyst. Jobs in the dataset: 4505. Experience levels: Mid (3-5 Yrs) (41%), Junior (0-2 Yrs) (24%), Senior (6-8 Yrs) (22%), Fresher (9%), Lead\/Architect (9+ Yrs) (5%). Most requested skills (share of the 4399 jobs that list skills): business analysis (38%), business analyst (21%), project management (16%), analytical (13%), agile (11%), automation (9%), sql (6%), consulting (6%), management (5%), analytics (5%). Salary in LPA (from 460 jobs with a disclosed salary): median 13.5, middle half between 8.0 and 20.0. Top cities: Chennai (15%), Pune (15%), Mumbai (13%), Gurgaon (13%), Bangalore (11%). Work mode: On-site (87%), Hybrid (7%), Remote (6%). Share of jobs marked fresher friendly: 18%. Main skill domains: Business Intelligence (99%), AI\/ML\/DL (1%).",
+    "job_count":4505
+  },
+  {
+    "id":"card_005",
+    "type":"role",
+    "title":"Role: Machine Learning Engineer",
+    "text":"Role: Machine Learning Engineer. Jobs in the dataset: 4004. Experience levels: Mid (3-5 Yrs) (39%), Junior (0-2 Yrs) (21%), Senior (6-8 Yrs) (20%), Fresher (12%), Lead\/Architect (9+ Yrs) (8%). Most requested skills (share of the 3867 jobs that list skills): machine learning (41%), artificial intelligence (35%), python (25%), computer science (11%), automation (11%), natural language processing (9%), sql (7%), coding (7%), generative ai (6%), deep learning (6%). Salary in LPA (from 473 jobs with a disclosed salary): median 14.0, middle half between 7.0 and 22.5. Top cities: Remote (15%), Noida (14%), Mumbai (12%), Chennai (12%), Pune (10%). Work mode: On-site (75%), Remote (15%), Hybrid (10%). Share of jobs marked fresher friendly: 20%. Main skill domains: AI\/ML\/DL (100%).",
+    "job_count":4004
+  },
+  {
+    "id":"card_006",
+    "type":"role",
+    "title":"Role: Data Engineer",
+    "text":"Role: Data Engineer. Jobs in the dataset: 1922. Experience levels: Mid (3-5 Yrs) (48%), Senior (6-8 Yrs) (26%), Junior (0-2 Yrs) (14%), Lead\/Architect (9+ Yrs) (6%), Fresher (5%). Most requested skills (share of the 1900 jobs that list skills): sql (21%), python (18%), data (16%), data engineering (13%), data modeling (10%), automation (10%), pyspark (10%), data quality (9%), analytics (8%), analytical (8%). Salary in LPA (from 216 jobs with a disclosed salary): median 17.0, middle half between 11.4 and 22.5. Top cities: Bangalore (18%), Pune (12%), Noida (11%), Remote (9%), Mumbai (9%). Work mode: On-site (76%), Hybrid (14%), Remote (10%). Share of jobs marked fresher friendly: 10%. Main skill domains: Data Engineering (46%), Cloud & DevOps (30%), Business Intelligence (20%), AI\/ML\/DL (4%).",
+    "job_count":1922
+  },
+  {
+    "id":"card_007",
+    "type":"role",
+    "title":"Role: Python Developer",
+    "text":"Role: Python Developer. Jobs in the dataset: 1586. Experience levels: Mid (3-5 Yrs) (49%), Senior (6-8 Yrs) (21%), Junior (0-2 Yrs) (19%), Fresher (8%), Lead\/Architect (9+ Yrs) (2%). Most requested skills (share of the 1546 jobs that list skills): python (40%), development (26%), javascript (19%), django (16%), sql (13%), backend (13%), python development (12%), css (10%), coding (10%), front end (10%). Salary in LPA (from 222 jobs with a disclosed salary): median 15.0, middle half between 10.2 and 20.2. Top cities: Mumbai (48%), Bangalore (34%), Hyderabad (8%), Pune (2%), Kolkata (2%). Work mode: On-site (84%), Hybrid (15%), Remote (2%). Share of jobs marked fresher friendly: 14%. Main skill domains: Data Science (60%), Cloud & DevOps (22%), AI\/ML\/DL (11%), Business Intelligence (4%), Data Engineering (3%).",
+    "job_count":1586
+  },
+  {
+    "id":"card_008",
+    "type":"role_level",
+    "title":"Role: Data Scientist - Senior (6-8 Yrs)",
+    "text":"Role: Data Scientist - Senior (6-8 Yrs). Jobs in the dataset: 1547. Experience levels: Senior (6-8 Yrs) (100%). Most requested skills (share of the 1525 jobs that list skills): python (34%), sql (27%), data (21%), machine learning (21%), data engineering (18%), pyspark (14%), data modeling (11%), analytics (10%), gcp (10%), data science (10%). Salary in LPA (from 232 jobs with a disclosed salary): median 22.5, middle half between 16.0 and 27.8. Top cities: Chennai (17%), Pune (14%), Noida (13%), Bangalore (11%), Mumbai (10%). Work mode: On-site (73%), Hybrid (18%), Remote (9%). Share of jobs marked fresher friendly: 0%. Main skill domains: Cloud & DevOps (32%), AI\/ML\/DL (26%), Business Intelligence (23%), Data Engineering (12%), Data Science (7%).",
+    "job_count":1547
+  },
+  {
+    "id":"card_009",
+    "type":"role_level",
+    "title":"Role: Data Scientist - Mid (3-5 Yrs)",
+    "text":"Role: Data Scientist - Mid (3-5 Yrs). Jobs in the dataset: 3074. Experience levels: Mid (3-5 Yrs) (100%). Most requested skills (share of the 2995 jobs that list skills): python (29%), machine learning (26%), sql (21%), data (15%), data analysis (15%), analytical (13%), data engineering (12%), analytics (12%), computer science (11%), data science (10%). Salary in LPA (from 370 jobs with a disclosed salary): median 15.0, middle half between 13.5 and 22.5. Top cities: Pune (14%), Chennai (13%), Mumbai (12%), Noida (12%), Gurgaon (10%). Work mode: On-site (76%), Hybrid (14%), Remote (10%). Share of jobs marked fresher friendly: 0%. Main skill domains: AI\/ML\/DL (33%), Business Intelligence (27%), Cloud & DevOps (21%), Data Engineering (11%), Data Science (8%).",
+    "job_count":3074
+  },
+  {
+    "id":"card_010",
+    "type":"role_level",
+    "title":"Role: Data Scientist - Fresher",
+    "text":"Role: Data Scientist - Fresher. Jobs in the dataset: 495. Experience levels: Fresher (100%). Most requested skills (share of the 492 jobs that list skills): machine learning (25%), python (20%), data analysis (17%), sql (16%), analytical (13%), data science (12%), computer science (10%), analytics (10%), automation (9%), data (9%). Salary in LPA (from 45 jobs with a disclosed salary): median 6.0, middle half between 3.4 and 17.5. Top cities: Mumbai (15%), Remote (14%), Noida (14%), Gurgaon (12%), Bangalore (10%). Work mode: On-site (80%), Remote (14%), Hybrid (6%). Share of jobs marked fresher friendly: 100%. Main skill domains: Business Intelligence (35%), AI\/ML\/DL (31%), Data Science (14%), Cloud & DevOps (12%), Data Engineering (7%).",
+    "job_count":495
+  },
+  {
+    "id":"card_011",
+    "type":"role_level",
+    "title":"Role: Data Scientist - Junior (0-2 Yrs)",
+    "text":"Role: Data Scientist - Junior (0-2 Yrs). Jobs in the dataset: 1005. Experience levels: Junior (0-2 Yrs) (100%). Most requested skills (share of the 1000 jobs that list skills): data analysis (24%), machine learning (23%), python (22%), analytical (17%), sql (15%), analytics (12%), computer science (11%), automation (9%), data (9%), data quality (9%). Salary in LPA (from 58 jobs with a disclosed salary): median 7.8, middle half between 4.8 and 11.4. Top cities: Mumbai (15%), Gurgaon (14%), Remote (13%), Noida (12%), Kolkata (11%). Work mode: On-site (84%), Remote (13%), Hybrid (3%). Share of jobs marked fresher friendly: 38%. Main skill domains: Business Intelligence (41%), AI\/ML\/DL (29%), Data Science (12%), Cloud & DevOps (10%), Data Engineering (8%).",
+    "job_count":1005
+  },
+  {
+    "id":"card_012",
+    "type":"role_level",
+    "title":"Role: Data Scientist - Lead\/Architect (9+ Yrs)",
+    "text":"Role: Data Scientist - Lead\/Architect (9+ Yrs). Jobs in the dataset: 334. Experience levels: Lead\/Architect (9+ Yrs) (100%). Most requested skills (share of the 332 jobs that list skills): python (28%), machine learning (20%), sql (18%), data (18%), data engineering (14%), gcp (13%), artificial intelligence (12%), computer science (11%), data science (11%), data modeling (10%). Salary in LPA (from 52 jobs with a disclosed salary): median 25.2, middle half between 15.0 and 32.5. Top cities: Noida (13%), Chennai (13%), Mumbai (13%), Gurgaon (11%), Bangalore (10%). Work mode: On-site (70%), Hybrid (20%), Remote (10%). Share of jobs marked fresher friendly: 0%. Main skill domains: Cloud & DevOps (31%), AI\/ML\/DL (27%), Business Intelligence (22%), Data Science (11%), Data Engineering (9%).",
+    "job_count":334
+  },
+  {
+    "id":"card_013",
+    "type":"role_level",
+    "title":"Role: Data Analyst - Junior (0-2 Yrs)",
+    "text":"Role: Data Analyst - Junior (0-2 Yrs). Jobs in the dataset: 1432. Experience levels: Junior (0-2 Yrs) (100%). Most requested skills (share of the 1426 jobs that list skills): data analysis (58%), analytical (16%), power bi (10%), excel (9%), project management (9%), business analysis (9%), python (9%), data management (8%), sql (8%), analytics (7%). Salary in LPA (from 145 jobs with a disclosed salary): median 4.5, middle half between 3.4 and 6.5. Top cities: Ahmedabad (14%), Noida (13%), Kolkata (13%), Bangalore (11%), Mumbai (10%). Work mode: On-site (91%), Remote (7%), Hybrid (2%). Share of jobs marked fresher friendly: 45%. Main skill domains: Business Intelligence (93%), AI\/ML\/DL (7%).",
+    "job_count":1432
+  },
+  {
+    "id":"card_014",
+    "type":"role_level",
+    "title":"Role: Data Analyst - Mid (3-5 Yrs)",
+    "text":"Role: Data Analyst - Mid (3-5 Yrs). Jobs in the dataset: 1915. Experience levels: Mid (3-5 Yrs) (100%). Most requested skills (share of the 1809 jobs that list skills): data analysis (54%), analytical (14%), sql (12%), power bi (11%), business analysis (10%), project management (10%), python (10%), automation (8%), analytics (8%), data management (8%). Salary in LPA (from 290 jobs with a disclosed salary): median 14.0, middle half between 7.2 and 14.0. Top cities: Bangalore (13%), Noida (12%), Pune (11%), Ahmedabad (11%), Mumbai (11%). Work mode: On-site (84%), Remote (9%), Hybrid (7%). Share of jobs marked fresher friendly: 0%. Main skill domains: Business Intelligence (94%), AI\/ML\/DL (6%).",
+    "job_count":1915
+  },
+  {
+    "id":"card_015",
+    "type":"role_level",
+    "title":"Role: Data Analyst - Senior (6-8 Yrs)",
+    "text":"Role: Data Analyst - Senior (6-8 Yrs). Jobs in the dataset: 609. Experience levels: Senior (6-8 Yrs) (100%). Most requested skills (share of the 591 jobs that list skills): data analysis (55%), business analysis (17%), sql (16%), analytical (15%), power bi (12%), python (10%), data management (10%), project management (9%), automation (9%), analytics (9%). Salary in LPA (from 97 jobs with a disclosed salary): median 15.0, middle half between 11.5 and 21.5. Top cities: Pune (15%), Bangalore (14%), Chennai (13%), Noida (11%), Kolkata (9%). Work mode: On-site (77%), Hybrid (14%), Remote (8%). Share of jobs marked fresher friendly: 0%. Main skill domains: Business Intelligence (93%), AI\/ML\/DL (7%).",
+    "job_count":609
+  },
+  {
+    "id":"card_016",
+    "type":"role_level",
+    "title":"Role: Data Analyst - Fresher",
+    "text":"Role: Data Analyst - Fresher. Jobs in the dataset: 637. Experience levels: Fresher (100%). Most requested skills (share of the 637 jobs that list skills): data analysis (56%), analytical (11%), excel (9%), data analytics (9%), project management (8%), python (8%), data management (8%), market research (8%), power bi (8%), business analysis (8%). Salary in LPA (from 89 jobs with a disclosed salary): median 3.8, middle half between 2.5 and 6.5. Top cities: Noida (16%), Kolkata (13%), Chennai (12%), Gurgaon (11%), Ahmedabad (11%). Work mode: On-site (90%), Remote (6%), Hybrid (3%). Share of jobs marked fresher friendly: 100%. Main skill domains: Business Intelligence (93%), AI\/ML\/DL (7%).",
+    "job_count":637
+  },
+  {
+    "id":"card_017",
+    "type":"role_level",
+    "title":"Role: Data Analyst - Lead\/Architect (9+ Yrs)",
+    "text":"Role: Data Analyst - Lead\/Architect (9+ Yrs). Jobs in the dataset: 136. Experience levels: Lead\/Architect (9+ Yrs) (100%). Most requested skills (share of the 135 jobs that list skills): data analysis (49%), sql (16%), analytical (16%), power bi (15%), python (15%), business analysis (13%), data analytics (12%), data (11%), analytics (11%), project management (10%). Salary in LPA (from 19 jobs with a disclosed salary): median 20.0, middle half between 14.2 and 27.5. Top cities: Noida (18%), Pune (15%), Chennai (14%), Kolkata (11%), Bangalore (9%). Work mode: On-site (84%), Remote (9%), Hybrid (7%). Share of jobs marked fresher friendly: 0%. Main skill domains: Business Intelligence (89%), AI\/ML\/DL (11%).",
+    "job_count":136
+  },
+  {
+    "id":"card_018",
+    "type":"role_level",
+    "title":"Role: Machine Learning Engineer - Mid (3-5 Yrs)",
+    "text":"Role: Machine Learning Engineer - Mid (3-5 Yrs). Jobs in the dataset: 1578. Experience levels: Mid (3-5 Yrs) (100%). Most requested skills (share of the 1489 jobs that list skills): machine learning (45%), artificial intelligence (33%), python (28%), computer science (12%), automation (12%), natural language processing (11%), sql (9%), generative ai (8%), ai (7%), gcp (6%). Salary in LPA (from 215 jobs with a disclosed salary): median 14.0, middle half between 11.0 and 17.5. Top cities: Remote (15%), Noida (13%), Mumbai (12%), Pune (12%), Chennai (11%). Work mode: On-site (73%), Remote (16%), Hybrid (12%). Share of jobs marked fresher friendly: 0%. Main skill domains: AI\/ML\/DL (100%).",
+    "job_count":1578
+  },
+  {
+    "id":"card_019",
+    "type":"role_level",
+    "title":"Role: Machine Learning Engineer - Senior (6-8 Yrs)",
+    "text":"Role: Machine Learning Engineer - Senior (6-8 Yrs). Jobs in the dataset: 817. Experience levels: Senior (6-8 Yrs) (100%). Most requested skills (share of the 790 jobs that list skills): machine learning (39%), artificial intelligence (32%), python (27%), automation (13%), computer science (11%), sql (9%), generative ai (8%), llm (8%), coding (8%), analytics (7%). Salary in LPA (from 101 jobs with a disclosed salary): median 22.5, middle half between 14.0 and 27.5. Top cities: Chennai (15%), Pune (13%), Noida (13%), Mumbai (11%), Remote (10%). Work mode: On-site (75%), Hybrid (15%), Remote (11%). Share of jobs marked fresher friendly: 0%. Main skill domains: AI\/ML\/DL (100%).",
+    "job_count":817
+  },
+  {
+    "id":"card_020",
+    "type":"role_level",
+    "title":"Role: Machine Learning Engineer - Lead\/Architect (9+ Yrs)",
+    "text":"Role: Machine Learning Engineer - Lead\/Architect (9+ Yrs). Jobs in the dataset: 303. Experience levels: Lead\/Architect (9+ Yrs) (100%). Most requested skills (share of the 299 jobs that list skills): artificial intelligence (36%), machine learning (30%), python (16%), architecture (12%), ai (10%), automation (10%), computer science (8%), generative ai (8%), intelligence (7%), cloud (6%). Salary in LPA (from 35 jobs with a disclosed salary): median 32.5, middle half between 22.5 and 47.5. Top cities: Chennai (18%), Mumbai (15%), Noida (15%), Remote (13%), Gurgaon (11%). Work mode: On-site (71%), Hybrid (17%), Remote (13%). Share of jobs marked fresher friendly: 0%. Main skill domains: AI\/ML\/DL (100%).",
+    "job_count":303
+  },
+  {
+    "id":"card_021",
+    "type":"role_level",
+    "title":"Role: Machine Learning Engineer - Fresher",
+    "text":"Role: Machine Learning Engineer - Fresher. Jobs in the dataset: 466. Experience levels: Fresher (100%). Most requested skills (share of the 461 jobs that list skills): artificial intelligence (38%), machine learning (37%), python (20%), computer science (12%), automation (10%), coding (8%), training (8%), c++ (7%), natural language processing (7%), javascript (6%). Salary in LPA (from 55 jobs with a disclosed salary): median 4.5, middle half between 2.8 and 16.2. Top cities: Noida (17%), Mumbai (17%), Remote (13%), Chennai (10%), Kolkata (9%). Work mode: On-site (81%), Remote (14%), Hybrid (5%). Share of jobs marked fresher friendly: 100%. Main skill domains: AI\/ML\/DL (100%).",
+    "job_count":466
+  },
+  {
+    "id":"card_022",
+    "type":"role_level",
+    "title":"Role: Machine Learning Engineer - Junior (0-2 Yrs)",
+    "text":"Role: Machine Learning Engineer - Junior (0-2 Yrs). Jobs in the dataset: 840. Experience levels: Junior (0-2 Yrs) (100%). Most requested skills (share of the 828 jobs that list skills): machine learning (45%), artificial intelligence (40%), python (22%), usage (12%), training (11%), computer science (10%), natural language processing (10%), coding (10%), analytical (9%), automation (9%). Salary in LPA (from 67 jobs with a disclosed salary): median 5.5, middle half between 4.5 and 10.0. Top cities: Remote (20%), Noida (15%), Mumbai (11%), Chennai (9%), Kolkata (9%). Work mode: On-site (76%), Remote (21%), Hybrid (3%). Share of jobs marked fresher friendly: 39%. Main skill domains: AI\/ML\/DL (100%).",
+    "job_count":840
+  },
+  {
+    "id":"card_023",
+    "type":"role_level",
+    "title":"Role: Data Engineer - Mid (3-5 Yrs)",
+    "text":"Role: Data Engineer - Mid (3-5 Yrs). Jobs in the dataset: 930. Experience levels: Mid (3-5 Yrs) (100%). Most requested skills (share of the 920 jobs that list skills): sql (21%), python (18%), data (16%), data engineering (13%), automation (11%), data modeling (11%), data quality (10%), analytical (9%), analytics (9%), pyspark (9%). Salary in LPA (from 98 jobs with a disclosed salary): median 14.0, middle half between 9.6 and 20.0. Top cities: Bangalore (19%), Pune (12%), Noida (11%), Remote (9%), Mumbai (8%). Work mode: On-site (74%), Hybrid (15%), Remote (10%). Share of jobs marked fresher friendly: 0%. Main skill domains: Data Engineering (45%), Cloud & DevOps (31%), Business Intelligence (20%), AI\/ML\/DL (4%).",
+    "job_count":930
+  },
+  {
+    "id":"card_024",
+    "type":"role_level",
+    "title":"Role: Data Engineer - Senior (6-8 Yrs)",
+    "text":"Role: Data Engineer - Senior (6-8 Yrs). Jobs in the dataset: 508. Experience levels: Senior (6-8 Yrs) (100%). Most requested skills (share of the 503 jobs that list skills): sql (25%), python (22%), data (20%), data engineering (17%), pyspark (16%), data modeling (11%), aws (10%), automation (10%), spark (9%), gcp (8%). Salary in LPA (from 84 jobs with a disclosed salary): median 20.0, middle half between 13.9 and 24.1. Top cities: Bangalore (17%), Pune (14%), Chennai (12%), Noida (10%), Remote (9%). Work mode: On-site (71%), Hybrid (19%), Remote (10%). Share of jobs marked fresher friendly: 0%. Main skill domains: Data Engineering (46%), Cloud & DevOps (32%), Business Intelligence (18%), AI\/ML\/DL (4%).",
+    "job_count":508
+  },
+  {
+    "id":"card_025",
+    "type":"role_level",
+    "title":"Role: Data Engineer - Lead\/Architect (9+ Yrs)",
+    "text":"Role: Data Engineer - Lead\/Architect (9+ Yrs). Jobs in the dataset: 122. Experience levels: Lead\/Architect (9+ Yrs) (100%). Most requested skills (share of the 121 jobs that list skills): data (20%), sql (15%), data engineering (12%), python (12%), automation (11%), pyspark (9%), data modeling (9%), development (8%), snowflake (8%), azure (7%). Salary in LPA (from 15 jobs with a disclosed salary): median 30.0, middle half between 26.9 and 33.8. Top cities: Mumbai (14%), Pune (11%), Noida (11%), Chennai (11%), Gurgaon (10%). Work mode: On-site (75%), Hybrid (16%), Remote (10%). Share of jobs marked fresher friendly: 0%. Main skill domains: Data Engineering (49%), Cloud & DevOps (32%), Business Intelligence (16%), AI\/ML\/DL (2%).",
+    "job_count":122
+  },
+  {
+    "id":"card_026",
+    "type":"role_level",
+    "title":"Role: Data Engineer - Junior (0-2 Yrs)",
+    "text":"Role: Data Engineer - Junior (0-2 Yrs). Jobs in the dataset: 270. Experience levels: Junior (0-2 Yrs) (100%). Most requested skills (share of the 266 jobs that list skills): sql (19%), python (11%), automation (11%), analytics (9%), analytical (9%), data engineering (9%), data processing (9%), data quality (9%), data modeling (9%), data (8%). Salary in LPA (from 14 jobs with a disclosed salary): median 6.8, middle half between 5.9 and 17.0. Top cities: Bangalore (21%), Noida (15%), Mumbai (10%), Pune (10%), Remote (9%). Work mode: On-site (89%), Remote (9%), Hybrid (2%). Share of jobs marked fresher friendly: 39%. Main skill domains: Data Engineering (52%), Business Intelligence (24%), Cloud & DevOps (19%), AI\/ML\/DL (6%).",
+    "job_count":270
+  },
+  {
+    "id":"card_027",
+    "type":"role_level",
+    "title":"Role: Data Engineer - Fresher",
+    "text":"Role: Data Engineer - Fresher. Jobs in the dataset: 92. Experience levels: Fresher (100%). Most requested skills (share of the 90 jobs that list skills): data (17%), oracle (14%), python (13%), pyspark (12%), cloud (12%), project management (10%), microsoft azure (10%), consulting (9%), sql (9%), data engineering (8%). Salary: limited disclosed salary data. Top cities: Noida (20%), Mumbai (13%), Remote (13%), Chennai (10%), Bangalore (9%). Work mode: On-site (77%), Remote (14%), Hybrid (9%). Share of jobs marked fresher friendly: 100%. Main skill domains: Data Engineering (42%), Cloud & DevOps (34%), Business Intelligence (18%), AI\/ML\/DL (5%).",
+    "job_count":92
+  },
+  {
+    "id":"card_028",
+    "type":"role_level",
+    "title":"Role: Business Analyst - Junior (0-2 Yrs)",
+    "text":"Role: Business Analyst - Junior (0-2 Yrs). Jobs in the dataset: 1070. Experience levels: Junior (0-2 Yrs) (100%). Most requested skills (share of the 1066 jobs that list skills): business analysis (40%), business analyst (24%), project management (19%), analytical (14%), agile (8%), business development (7%), analytics (7%), automation (7%), market research (6%), excel (6%). Salary in LPA (from 66 jobs with a disclosed salary): median 5.8, middle half between 3.9 and 9.0. Top cities: Mumbai (18%), Gurgaon (14%), Pune (14%), Chennai (10%), Bangalore (10%). Work mode: On-site (93%), Remote (5%), Hybrid (1%). Share of jobs marked fresher friendly: 38%. Main skill domains: Business Intelligence (99%), AI\/ML\/DL (1%).",
+    "job_count":1070
+  },
+  {
+    "id":"card_029",
+    "type":"role_level",
+    "title":"Role: Business Analyst - Senior (6-8 Yrs)",
+    "text":"Role: Business Analyst - Senior (6-8 Yrs). Jobs in the dataset: 990. Experience levels: Senior (6-8 Yrs) (100%). Most requested skills (share of the 963 jobs that list skills): business analysis (41%), business analyst (23%), project management (14%), agile (12%), automation (10%), analytical (10%), sql (7%), salesforce (6%), analysis (6%), requirement gathering (6%). Salary in LPA (from 134 jobs with a disclosed salary): median 19.0, middle half between 13.0 and 24.0. Top cities: Chennai (21%), Pune (16%), Bangalore (12%), Noida (10%), Gurgaon (9%). Work mode: On-site (81%), Hybrid (14%), Remote (5%). Share of jobs marked fresher friendly: 0%. Main skill domains: Business Intelligence (99%), AI\/ML\/DL (1%).",
+    "job_count":990
+  },
+  {
+    "id":"card_030",
+    "type":"role_level",
+    "title":"Role: Business Analyst - Mid (3-5 Yrs)",
+    "text":"Role: Business Analyst - Mid (3-5 Yrs). Jobs in the dataset: 1830. Experience levels: Mid (3-5 Yrs) (100%). Most requested skills (share of the 1772 jobs that list skills): business analysis (35%), business analyst (18%), project management (15%), analytical (14%), agile (12%), automation (10%), sql (7%), sap (6%), consulting (6%), management (5%). Salary in LPA (from 205 jobs with a disclosed salary): median 14.0, middle half between 8.8 and 16.0. Top cities: Gurgaon (14%), Chennai (14%), Pune (14%), Mumbai (14%), Bangalore (11%). Work mode: On-site (87%), Hybrid (7%), Remote (6%). Share of jobs marked fresher friendly: 0%. Main skill domains: Business Intelligence (98%), AI\/ML\/DL (2%).",
+    "job_count":1830
+  },
+  {
+    "id":"card_031",
+    "type":"role_level",
+    "title":"Role: Business Analyst - Lead\/Architect (9+ Yrs)",
+    "text":"Role: Business Analyst - Lead\/Architect (9+ Yrs). Jobs in the dataset: 218. Experience levels: Lead\/Architect (9+ Yrs) (100%). Most requested skills (share of the 209 jobs that list skills): business analysis (42%), business analyst (22%), project management (15%), agile (8%), gap analysis (7%), automation (7%), sap (7%), analytical (7%), architecture (7%), operations (6%). Salary in LPA (from 20 jobs with a disclosed salary): median 22.5, middle half between 22.5 and 25.6. Top cities: Chennai (22%), Pune (16%), Noida (13%), Mumbai (13%), Bangalore (8%). Work mode: On-site (82%), Hybrid (14%), Remote (4%). Share of jobs marked fresher friendly: 0%. Main skill domains: Business Intelligence (100%).",
+    "job_count":218
+  },
+  {
+    "id":"card_032",
+    "type":"role_level",
+    "title":"Role: Business Analyst - Fresher",
+    "text":"Role: Business Analyst - Fresher. Jobs in the dataset: 397. Experience levels: Fresher (100%). Most requested skills (share of the 389 jobs that list skills): business analysis (38%), project management (21%), business analyst (20%), analytical (11%), agile (10%), automation (8%), business development (7%), consulting (6%), analytics (6%), management (5%). Salary in LPA (from 35 jobs with a disclosed salary): median 4.2, middle half between 3.0 and 17.5. Top cities: Pune (19%), Chennai (18%), Noida (11%), Gurgaon (11%), Bangalore (10%). Work mode: On-site (91%), Hybrid (5%), Remote (4%). Share of jobs marked fresher friendly: 100%. Main skill domains: Business Intelligence (99%), AI\/ML\/DL (1%).",
+    "job_count":397
+  },
+  {
+    "id":"card_033",
+    "type":"role_level",
+    "title":"Role: Python Developer - Mid (3-5 Yrs)",
+    "text":"Role: Python Developer - Mid (3-5 Yrs). Jobs in the dataset: 785. Experience levels: Mid (3-5 Yrs) (100%). Most requested skills (share of the 755 jobs that list skills): python (39%), development (23%), javascript (18%), django (15%), sql (15%), backend (12%), git (11%), postgresql (11%), coding (11%), python development (11%). Salary in LPA (from 116 jobs with a disclosed salary): median 14.0, middle half between 10.0 and 16.2. Top cities: Mumbai (48%), Bangalore (35%), Hyderabad (7%), Pune (2%), Kolkata (2%). Work mode: On-site (83%), Hybrid (15%), Remote (2%). Share of jobs marked fresher friendly: 0%. Main skill domains: Data Science (59%), Cloud & DevOps (22%), AI\/ML\/DL (11%), Business Intelligence (5%), Data Engineering (3%).",
+    "job_count":785
+  },
+  {
+    "id":"card_034",
+    "type":"role_level",
+    "title":"Role: Python Developer - Senior (6-8 Yrs)",
+    "text":"Role: Python Developer - Senior (6-8 Yrs). Jobs in the dataset: 339. Experience levels: Senior (6-8 Yrs) (100%). Most requested skills (share of the 330 jobs that list skills): python (48%), development (35%), django (19%), javascript (15%), python development (14%), react.js (14%), aws (13%), java (12%), sql (12%), microservices (11%). Salary in LPA (from 82 jobs with a disclosed salary): median 20.0, middle half between 15.0 and 23.8. Top cities: Bangalore (37%), Mumbai (35%), Hyderabad (15%), Pune (5%), Chennai (1%). Work mode: On-site (72%), Hybrid (27%), Remote (1%). Share of jobs marked fresher friendly: 0%. Main skill domains: Data Science (51%), Cloud & DevOps (32%), AI\/ML\/DL (10%), Data Engineering (4%), Business Intelligence (3%).",
+    "job_count":339
+  },
+  {
+    "id":"card_035",
+    "type":"role_level",
+    "title":"Role: Python Developer - Fresher",
+    "text":"Role: Python Developer - Fresher. Jobs in the dataset: 132. Experience levels: Fresher (100%). Most requested skills (share of the 131 jobs that list skills): javascript (25%), python (23%), css (23%), development (21%), coding (13%), jquery (13%), sql (11%), c++ (11%), backend (11%), php (11%). Salary: limited disclosed salary data. Top cities: Mumbai (65%), Bangalore (26%), Hyderabad (2%), Kolkata (2%), Mumbai Suburban (2%). Work mode: On-site (98%), Remote (1%), Hybrid (1%). Share of jobs marked fresher friendly: 100%. Main skill domains: Data Science (76%), Cloud & DevOps (11%), AI\/ML\/DL (6%), Business Intelligence (6%), Data Engineering (2%).",
+    "job_count":132
+  },
+  {
+    "id":"card_036",
+    "type":"role_level",
+    "title":"Role: Python Developer - Lead\/Architect (9+ Yrs)",
+    "text":"Role: Python Developer - Lead\/Architect (9+ Yrs). Jobs in the dataset: 32. Experience levels: Lead\/Architect (9+ Yrs) (100%). Most requested skills (share of the 32 jobs that list skills): python (53%), development (44%), sql (19%), python development (16%), cloud (16%), javascript (16%), django (12%), pandas (12%), interviewing (9%), react.js (9%). Salary: limited disclosed salary data. Top cities: Mumbai (44%), Bangalore (34%), Hyderabad (12%), Pune (3%), Kochi (3%). Work mode: On-site (84%), Hybrid (16%). Share of jobs marked fresher friendly: 0%. Main skill domains: Data Science (53%), Cloud & DevOps (28%), Data Engineering (9%), AI\/ML\/DL (9%).",
+    "job_count":32
+  },
+  {
+    "id":"card_037",
+    "type":"role_level",
+    "title":"Role: Python Developer - Junior (0-2 Yrs)",
+    "text":"Role: Python Developer - Junior (0-2 Yrs). Jobs in the dataset: 298. Experience levels: Junior (0-2 Yrs) (100%). Most requested skills (share of the 298 jobs that list skills): python (40%), javascript (26%), development (22%), front end (21%), django (20%), backend (19%), mysql (15%), python development (14%), coding (12%), postgresql (11%). Salary in LPA (from 10 jobs with a disclosed salary): median 5.1, middle half between 4.3 and 9.0. Top cities: Mumbai (56%), Bangalore (34%), Hyderabad (4%), Kolkata (2%), Remote (2%). Work mode: On-site (91%), Hybrid (5%), Remote (4%). Share of jobs marked fresher friendly: 29%. Main skill domains: Data Science (67%), Cloud & DevOps (15%), AI\/ML\/DL (12%), Business Intelligence (4%), Data Engineering (1%).",
+    "job_count":298
+  },
+  {
+    "id":"card_038",
+    "type":"city",
+    "title":"City: Mumbai",
+    "text":"City: Mumbai. Jobs in the dataset: 3276. Experience levels: Mid (3-5 Yrs) (44%), Junior (0-2 Yrs) (23%), Senior (6-8 Yrs) (17%), Fresher (10%), Lead\/Architect (9+ Yrs) (5%). Most requested skills (share of the 3201 jobs that list skills): python (17%), data analysis (15%), machine learning (14%), sql (12%), analytical (10%), business analysis (10%), computer science (9%), automation (8%), artificial intelligence (8%), javascript (7%). Salary in LPA (from 353 jobs with a disclosed salary): median 14.0, middle half between 9.5 and 20.0. Top cities: Mumbai (100%). Work mode: On-site (92%), Hybrid (7%), Remote (1%). Share of jobs marked fresher friendly: 19%. Main skill domains: Business Intelligence (40%), AI\/ML\/DL (24%), Data Science (19%), Cloud & DevOps (10%), Data Engineering (7%).",
+    "job_count":3276
+  },
+  {
+    "id":"card_039",
+    "type":"city",
+    "title":"City: Bangalore",
+    "text":"City: Bangalore. Jobs in the dataset: 2830. Experience levels: Mid (3-5 Yrs) (47%), Senior (6-8 Yrs) (23%), Junior (0-2 Yrs) (19%), Fresher (7%), Lead\/Architect (9+ Yrs) (4%). Most requested skills (share of the 2778 jobs that list skills): python (25%), machine learning (21%), data analysis (18%), sql (16%), analytical (14%), automation (11%), analytics (10%), business analysis (10%), computer science (9%), agile (8%). Salary in LPA (from 261 jobs with a disclosed salary): median 15.0, middle half between 9.5 and 21.0. Top cities: Bangalore (100%). Work mode: On-site (90%), Hybrid (9%), Remote (1%). Share of jobs marked fresher friendly: 13%. Main skill domains: Business Intelligence (44%), AI\/ML\/DL (27%), Data Science (12%), Cloud & DevOps (11%), Data Engineering (6%).",
+    "job_count":2830
+  },
+  {
+    "id":"card_040",
+    "type":"city",
+    "title":"City: Chennai",
+    "text":"City: Chennai. Jobs in the dataset: 2666. Experience levels: Mid (3-5 Yrs) (42%), Senior (6-8 Yrs) (27%), Junior (0-2 Yrs) (15%), Fresher (9%), Lead\/Architect (9+ Yrs) (7%). Most requested skills (share of the 2602 jobs that list skills): python (22%), machine learning (16%), sql (15%), data analysis (15%), data (12%), business analysis (12%), analytical (10%), artificial intelligence (9%), automation (8%), gcp (8%). Salary in LPA (from 371 jobs with a disclosed salary): median 15.0, middle half between 10.0 and 22.5. Top cities: Chennai (100%). Work mode: On-site (85%), Hybrid (15%), Remote (1%). Share of jobs marked fresher friendly: 14%. Main skill domains: Business Intelligence (50%), AI\/ML\/DL (28%), Cloud & DevOps (13%), Data Engineering (8%), Data Science (1%).",
+    "job_count":2666
+  },
+  {
+    "id":"card_041",
+    "type":"city",
+    "title":"City: Pune",
+    "text":"City: Pune. Jobs in the dataset: 2606. Experience levels: Mid (3-5 Yrs) (46%), Senior (6-8 Yrs) (25%), Junior (0-2 Yrs) (15%), Fresher (8%), Lead\/Architect (9+ Yrs) (5%). Most requested skills (share of the 2562 jobs that list skills): python (24%), sql (18%), data analysis (15%), machine learning (15%), business analysis (13%), data (12%), analytical (10%), data engineering (10%), automation (8%), artificial intelligence (8%). Salary in LPA (from 322 jobs with a disclosed salary): median 18.2, middle half between 13.5 and 23.7. Top cities: Pune (100%). Work mode: On-site (81%), Hybrid (18%), Remote (1%). Share of jobs marked fresher friendly: 14%. Main skill domains: Business Intelligence (51%), AI\/ML\/DL (25%), Cloud & DevOps (14%), Data Engineering (7%), Data Science (2%).",
+    "job_count":2606
+  },
+  {
+    "id":"card_042",
+    "type":"city",
+    "title":"City: Noida",
+    "text":"City: Noida. Jobs in the dataset: 2585. Experience levels: Mid (3-5 Yrs) (40%), Junior (0-2 Yrs) (22%), Senior (6-8 Yrs) (20%), Fresher (12%), Lead\/Architect (9+ Yrs) (6%). Most requested skills (share of the 2508 jobs that list skills): data analysis (16%), python (14%), machine learning (13%), artificial intelligence (11%), sql (10%), analytical (9%), automation (9%), business analysis (8%), project management (8%), computer science (7%). Salary in LPA (from 332 jobs with a disclosed salary): median 12.5, middle half between 5.2 and 18.8. Top cities: Noida (100%). Work mode: On-site (90%), Hybrid (10%), Remote (0%). Share of jobs marked fresher friendly: 21%. Main skill domains: Business Intelligence (48%), AI\/ML\/DL (31%), Cloud & DevOps (9%), Data Engineering (8%), Data Science (5%).",
+    "job_count":2585
+  },
+  {
+    "id":"card_043",
+    "type":"city",
+    "title":"City: Gurgaon",
+    "text":"City: Gurgaon. Jobs in the dataset: 2210. Experience levels: Mid (3-5 Yrs) (44%), Junior (0-2 Yrs) (24%), Senior (6-8 Yrs) (18%), Fresher (10%), Lead\/Architect (9+ Yrs) (5%). Most requested skills (share of the 2181 jobs that list skills): data analysis (17%), python (17%), machine learning (14%), business analysis (13%), sql (12%), analytical (12%), automation (10%), project management (10%), analytics (10%), artificial intelligence (8%). Salary in LPA (from 217 jobs with a disclosed salary): median 14.0, middle half between 5.5 and 21.2. Top cities: Gurgaon (100%). Work mode: On-site (92%), Hybrid (7%), Remote (1%). Share of jobs marked fresher friendly: 20%. Main skill domains: Business Intelligence (56%), AI\/ML\/DL (29%), Data Engineering (7%), Cloud & DevOps (6%), Data Science (3%).",
+    "job_count":2210
+  },
+  {
+    "id":"card_044",
+    "type":"city",
+    "title":"City: Remote",
+    "text":"City: Remote. Jobs in the dataset: 2010. Experience levels: Mid (3-5 Yrs) (44%), Junior (0-2 Yrs) (23%), Senior (6-8 Yrs) (18%), Fresher (10%), Lead\/Architect (9+ Yrs) (5%). Most requested skills (share of the 1951 jobs that list skills): machine learning (21%), data analysis (17%), artificial intelligence (16%), automation (15%), analytical (13%), python (11%), computer science (11%), analytics (9%), coding (9%), sql (9%). Salary in LPA (from 153 jobs with a disclosed salary): median 14.0, middle half between 10.0 and 17.5. Top cities: Remote (100%). Work mode: Remote (100%). Share of jobs marked fresher friendly: 20%. Main skill domains: AI\/ML\/DL (42%), Business Intelligence (40%), Data Engineering (8%), Cloud & DevOps (7%), Data Science (4%).",
+    "job_count":2010
+  },
+  {
+    "id":"card_045",
+    "type":"city",
+    "title":"City: Kolkata",
+    "text":"City: Kolkata. Jobs in the dataset: 1735. Experience levels: Mid (3-5 Yrs) (39%), Junior (0-2 Yrs) (27%), Senior (6-8 Yrs) (18%), Fresher (11%), Lead\/Architect (9+ Yrs) (5%). Most requested skills (share of the 1684 jobs that list skills): data analysis (21%), python (15%), machine learning (13%), artificial intelligence (10%), analytical (9%), sql (9%), business analysis (9%), project management (7%), automation (7%), data (6%). Salary in LPA (from 154 jobs with a disclosed salary): median 14.0, middle half between 5.6 and 16.9. Top cities: Kolkata (100%). Work mode: On-site (93%), Hybrid (6%), Remote (1%). Share of jobs marked fresher friendly: 23%. Main skill domains: Business Intelligence (52%), AI\/ML\/DL (27%), Cloud & DevOps (10%), Data Engineering (7%), Data Science (4%).",
+    "job_count":1735
+  },
+  {
+    "id":"card_046",
+    "type":"city",
+    "title":"City: Ahmedabad",
+    "text":"City: Ahmedabad. Jobs in the dataset: 1352. Experience levels: Mid (3-5 Yrs) (41%), Junior (0-2 Yrs) (32%), Senior (6-8 Yrs) (13%), Fresher (11%), Lead\/Architect (9+ Yrs) (3%). Most requested skills (share of the 1311 jobs that list skills): data analysis (25%), business analysis (12%), project management (11%), analytical (11%), machine learning (10%), python (10%), artificial intelligence (9%), automation (6%), sql (6%), business analyst (6%). Salary in LPA (from 170 jobs with a disclosed salary): median 9.6, middle half between 4.8 and 14.0. Top cities: Ahmedabad (100%). Work mode: On-site (95%), Hybrid (4%), Remote (0%). Share of jobs marked fresher friendly: 25%. Main skill domains: Business Intelligence (64%), AI\/ML\/DL (23%), Cloud & DevOps (5%), Data Engineering (4%), Data Science (4%).",
+    "job_count":1352
+  },
+  {
+    "id":"card_047",
+    "type":"city",
+    "title":"City: Delhi",
+    "text":"City: Delhi. Jobs in the dataset: 920. Experience levels: Mid (3-5 Yrs) (47%), Junior (0-2 Yrs) (21%), Senior (6-8 Yrs) (19%), Fresher (9%), Lead\/Architect (9+ Yrs) (3%). Most requested skills (share of the 894 jobs that list skills): python (21%), data analysis (19%), machine learning (18%), sql (17%), business analysis (15%), analytical (14%), data (12%), analytics (9%), artificial intelligence (9%), business analyst (8%). Salary in LPA (from 112 jobs with a disclosed salary): median 14.0, middle half between 6.8 and 21.8. Top cities: Delhi (100%). Work mode: On-site (88%), Hybrid (10%), Remote (2%). Share of jobs marked fresher friendly: 18%. Main skill domains: Business Intelligence (52%), AI\/ML\/DL (28%), Cloud & DevOps (12%), Data Engineering (6%), Data Science (2%).",
+    "job_count":920
+  },
+  {
+    "id":"card_048",
+    "type":"city",
+    "title":"City: Hyderabad",
+    "text":"City: Hyderabad. Jobs in the dataset: 538. Experience levels: Mid (3-5 Yrs) (46%), Senior (6-8 Yrs) (36%), Junior (0-2 Yrs) (7%), Lead\/Architect (9+ Yrs) (6%), Fresher (5%). Most requested skills (share of the 524 jobs that list skills): python (47%), data (22%), sql (22%), machine learning (19%), data engineering (15%), aws (13%), development (13%), artificial intelligence (12%), pyspark (12%), generative ai (8%). Salary in LPA (from 145 jobs with a disclosed salary): median 20.0, middle half between 13.5 and 25.5. Top cities: Hyderabad (100%). Work mode: On-site (59%), Hybrid (41%). Share of jobs marked fresher friendly: 7%. Main skill domains: AI\/ML\/DL (32%), Business Intelligence (26%), Cloud & DevOps (22%), Data Science (10%), Data Engineering (10%).",
+    "job_count":538
+  },
+  {
+    "id":"card_049",
+    "type":"city",
+    "title":"City: Hubli",
+    "text":"City: Hubli. Jobs in the dataset: 38. Experience levels: Junior (0-2 Yrs) (37%), Mid (3-5 Yrs) (34%), Fresher (13%), Senior (6-8 Yrs) (13%), Lead\/Architect (9+ Yrs) (3%). Most requested skills (share of the 38 jobs that list skills): data analysis (21%), business analyst (21%), python (18%), business analysis (18%), analytical (16%), spark (13%), project management (13%), oracle (11%), data management (11%), data warehousing (11%). Salary: limited disclosed salary data. Top cities: Hubli (100%). Work mode: On-site (100%). Share of jobs marked fresher friendly: 24%. Main skill domains: Business Intelligence (66%), Cloud & DevOps (16%), AI\/ML\/DL (8%), Data Science (8%), Data Engineering (3%).",
+    "job_count":38
+  },
+  {
+    "id":"card_050",
+    "type":"city",
+    "title":"City: Mumbai Suburban",
+    "text":"City: Mumbai Suburban. Jobs in the dataset: 33. Experience levels: Mid (3-5 Yrs) (36%), Junior (0-2 Yrs) (30%), Fresher (15%), Senior (6-8 Yrs) (12%), Lead\/Architect (9+ Yrs) (6%). Most requested skills (share of the 31 jobs that list skills): sql (23%), machine learning (16%), business analysis (16%), python (13%), analysis (13%), data (13%), .net (13%), artificial intelligence (13%), power bi (10%), associate professor (10%). Salary in LPA (from 13 jobs with a disclosed salary): median 8.0, middle half between 3.5 and 10.0. Top cities: Mumbai Suburban (100%). Work mode: On-site (91%), Hybrid (9%). Share of jobs marked fresher friendly: 27%. Main skill domains: Business Intelligence (42%), Data Science (24%), AI\/ML\/DL (24%), Cloud & DevOps (6%), Data Engineering (3%).",
+    "job_count":33
+  }
+]
