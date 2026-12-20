@@ -8,6 +8,13 @@ from sqlalchemy import create_engine, text
 load_dotenv()
 
 
+def _connect_args():
+    if os.getenv("DB_SSL", "false").lower() == "true":
+        import certifi
+        return {"ssl": {"ca": certifi.where()}}
+    return {}
+
+
 def _build_url(user, password):
     host = os.getenv("DB_HOST", "localhost")
     port = os.getenv("DB_PORT", "3306")
@@ -34,7 +41,8 @@ def get_admin_engine():
         _build_url(
             os.getenv("DB_ADMIN_USER"),
             os.getenv("DB_ADMIN_PASSWORD")
-        )
+        ),
+        connect_args=_connect_args(),
     )
 
 
@@ -45,8 +53,17 @@ def get_reader_engine():
             os.getenv("DB_READER_USER"),
             os.getenv("DB_READER_PASSWORD")
         ),
+        connect_args=_connect_args(),
         pool_pre_ping=True,
     )
+
+
+def get_connection():
+    """
+    Backward-compatible connection helper for API endpoints.
+    Uses the read-only database user.
+    """
+    return get_reader_engine().connect()
 
 
 def get_schema():

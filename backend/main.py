@@ -41,26 +41,21 @@ def schema():
         "message": "Schema endpoint available.",
     }
 
-
 @app.get("/api/stats")
 def stats():
-    from db import get_connection
+    from db import get_reader_engine
+    from sqlalchemy import text
 
-    conn = get_connection()
+    with get_reader_engine().connect() as conn:
+        result = conn.execute(
+            text("SELECT COUNT(*) AS total_jobs FROM jobs")
+        )
 
-    try:
-        cursor = conn.cursor(dictionary=True)
-
-        cursor.execute("SELECT COUNT(*) AS total_jobs FROM jobs")
-        total_jobs = cursor.fetchone()["total_jobs"]
+        row = result.fetchone()
 
         return {
-            "total_jobs": total_jobs,
+            "total_jobs": row[0],
         }
-
-    finally:
-        cursor.close()
-        conn.close()
 
 
 @app.post("/api/ask")
