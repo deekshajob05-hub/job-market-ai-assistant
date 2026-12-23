@@ -13,8 +13,6 @@ KNOWLEDGE_DIR = Path(__file__).parent / "knowledge"
 TOP_K = 4
 MIN_SCORE = float(os.getenv("RAG_MIN_SCORE", "0.30"))
 
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
-
 
 def load_knowledge():
     cards = json.loads(
@@ -103,6 +101,8 @@ Job market knowledge:
 
 Give a clear, useful answer.
 """
+
+    client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
     response = client.models.generate_content(
         model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite"),
